@@ -11,9 +11,9 @@ environmental awareness, and a greener future.
 
 ## 🛠️ Tech Stack
 - Next.js + React
-- JavaScript / TypeScript
+- JavaScript
 - Tailwind CSS
-- shadcn/ui
+- Material UI and daisyUI
 
 ## 🚀 How to Run Locally
 
