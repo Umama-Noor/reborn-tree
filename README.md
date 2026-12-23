@@ -6,11 +6,11 @@ environmental awareness, and a greener future.
 ## ✨ Features
 - Beautiful and responsive landing page
 - Modern UI with Tailwind CSS
-- Fast performance with Vite + React
+- Fast performance with Next.js + React
 - Clean and reusable components
 
 ## 🛠️ Tech Stack
-- React + Vite
+- Next.js + React
 - JavaScript / TypeScript
 - Tailwind CSS
 - shadcn/ui
